@@ -1,0 +1,83 @@
+body{
+    background-image:linear-gradient(to bottom right, rgb(213, 28, 127), rgb(125, 6, 125) 30%, rgb(12, 51, 129));
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: xx-large;
+    margin-left:150px;
+    margin-top: 90px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    margin-left: 810px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: -45px;
+}
+#one{
+    border: white 2px solid;
+    background-color: white;
+    padding: 2px 15px 2px 15px;
+    color: rgb(125, 6, 125);
+    font-weight: bold ;
+    border-radius:80px;
+    margin-top: -05px;
+}
+li{
+    margin-left: 40px;
+    color: white;
+}
+#two{
+    margin-left:1280px;
+    font-size: 50px;
+    font-weight: lighter;
+    font-family:Arial, Helvetica, sans-serif;
+}
+#three{
+    margin-left: 1140px;
+    font-size: 30px;
+    color: white;
+    margin-top:-20px;
+    letter-spacing: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#five{
+    margin-left: 1180px;
+    border-bottom: white solid ;
+    width: 200px;
+}
+#four{
+    margin-top: 30px;
+    margin-right: 130px;
+    text-align: right;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#six{
+    margin-left: 1170px;
+    border: solid rgb(105, 5, 155);
+    text-align: center;
+    padding-left: 10px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    margin-right:130px;
+    margin-top: 80px;
+    background-color: rgb(105, 5, 155);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+img{
+    margin-top: -500px;
+}
+#seven{
+    text-align: center;
+    color: white;
+    font-size: large;
+    margin-top: 50px;
+}
